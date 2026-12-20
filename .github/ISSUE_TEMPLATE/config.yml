@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Guides
+    url: https://github.com/ZIPender/cobblemon_expeditions_doc#guides
+    about: Commands, money rewards and multi-server setup
+  - name: Discord
+    url: https://discord.gg/8hpVCy5GzU
+    about: Questions and help

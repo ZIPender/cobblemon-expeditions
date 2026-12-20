@@ -237,3 +237,22 @@ player state behind it is shared.
   its own snapshot-on-quit mechanism, those two writers need to be checked against
   each other on a test pair before this goes near production. This is the part most
   likely to bite, and it depends on software the mod can't see.
+
+## Quick answers
+
+**Do I need any of this for a single server?**
+No. Everything here is opt-in. A single server or a singleplayer world keeps expedition
+data in the world save with no configuration at all.
+
+**My board is empty on the second server.**
+That is the default behaviour before you turn sync on: each world save holds its own
+copy. See [the quickstart](#quickstart-turning-sync-on).
+
+**My rank followed me but my Pokémon did not.**
+Expected. This mod syncs expedition data, not Pokémon. Party and PC boxes are handled
+by your network's own sync layer.
+
+**Can two servers hand out the same reward?**
+No. Reward claims and expedition completions go through an atomic claim, so exactly
+one server in the network can act on each. If you are writing your own backend, that
+is the part to get right - see [the four rules](storage-api.md#the-four-rules).
