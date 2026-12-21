@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/expedition_team.jpg" width="100%" alt="A team of Pokémon around a Gold Expedition Board: Dragonite, Lucario, Eevee, Pikachu, Bulbasaur, Gengar and Charizard.">
+  <img src="media/banner.jpg" width="100%" alt="Cobblemon Expeditions: Dragonite, Lucario, Eevee, Pikachu, Bulbasaur, Gengar and Charizard around a Gold Expedition Board.">
 </p>
 
 <h1 align="center">Cobblemon Expeditions</h1>
