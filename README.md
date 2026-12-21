@@ -5,13 +5,16 @@
 <h1 align="center">Cobblemon Expeditions</h1>
 
 <p align="center">
-  <a href="https://modrinth.com/mod/cobblemon_expeditions"><b>Download</b></a> ·
+  <b>Download:</b>
+  <a href="https://modrinth.com/mod/cobblemon_expeditions">Modrinth</a> ·
+  <a href="https://www.curseforge.com/minecraft/mc-mods/cobblemon-expeditions">CurseForge</a>
+  &nbsp;|&nbsp;
   <a href="#expeditions">Expeditions</a> ·
   <a href="#boards">Boards</a> ·
   <a href="#install">Install</a> ·
   <a href="#guides">Guides</a> ·
   <a href="https://discord.gg/8hpVCy5GzU">Discord</a> ·
-  <a href="https://github.com/ZIPender/cobblemon_expeditions_doc/issues/new/choose">Report a bug</a>
+  <a href="https://github.com/ZIPender/cobblemon-expeditions/issues/new/choose">Report a bug</a>
 </p>
 
 Send the Pokémon in your PC on timed expeditions. They bring back loot and XP, even while you're offline.
@@ -120,7 +123,7 @@ Needs Minecraft 1.21.1 and Cobblemon 1.7 or newer. Install it on client and serv
 *   **Fabric:** also needs Fabric API and Fabric Language Kotlin.
 *   **NeoForge:** also needs Kotlin for Forge.
 
-**Found a bug, or have an idea?** [Open an issue](https://github.com/ZIPender/cobblemon_expeditions_doc/issues/new/choose).
+**Found a bug, or have an idea?** [Open an issue](https://github.com/ZIPender/cobblemon-expeditions/issues/new/choose).
 
 ## Guides
 
